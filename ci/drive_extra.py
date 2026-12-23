@@ -219,7 +219,7 @@ def main():
             print('no audio-only tile', flush=True)
             return 1
     else:
-        video = [l for l in labels if l == 'فيديو' or l.startswith('فيديو ')]
+        video = [l for l in labels if l == 'فيديو' or l.startswith('فيديو ') or l == 'أعلى جودة']
         # A site that reports one rendition, or none with a height, still shows a
         # full picker: one video tile plus the mp3 tile. Press what is there.
         if not video:
